@@ -1,0 +1,30 @@
+{
+  "name": "mcp-learn",
+  "version": "1.0.0",
+  "main": "index.js",
+  "bin": {
+    "mcp-learn": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node build/index.js",
+    "inspect": "set DANGEROUSLY_OMIT_AUTH=true && npm run build && npx @modelcontextprotocol/inspector "
+  },
+  "files": [
+    "build"
+  ],
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "description": "",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "typescript": "^6.0.2"
+  }
+}

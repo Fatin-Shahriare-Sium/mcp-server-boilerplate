@@ -1,0 +1,12 @@
+{
+	"servers": {
+		"my-mcp-server-397f2af7": {
+			"type": "stdio",
+			"command": "npm",
+			"args": [
+				"start"
+			]
+		}
+	},
+	"inputs": []
+}
